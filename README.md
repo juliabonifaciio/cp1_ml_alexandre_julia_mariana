@@ -1,11 +1,5 @@
 # Case iFood — Previsão de Resposta a Campanha de Marketing
 
-**Disciplina:** Machine Learning & Statistical Computing  
-**Turma:** 1TIAPR-2025 (2º semestre)  
-**Autores:** Alexandre, Mariana, Julia
-
----
-
 ## Objetivo
 
 Identificar quais clientes têm maior probabilidade de responder positivamente a uma campanha de marketing. Como o orçamento é limitado, o modelo precisa ser preciso — melhor abordar poucos clientes certos do que muitos errados.
